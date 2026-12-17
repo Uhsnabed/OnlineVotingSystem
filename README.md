@@ -1,6 +1,9 @@
 # Android-Based Online Voting System
 
 An Android-based online voting application developed using **Java, XML, and Firebase** during summer training. The application provides a digital voting workflow with OTP-based verification, voter validation, candidate selection, and result management.
+<img width="650" height="950" alt="image" src="https://github.com/user-attachments/assets/56670f55-37b0-44ae-9cb1-6594513e0f7d" /> <img width="628" height="637" alt="image" src="https://github.com/user-attachments/assets/84f47864-d0eb-4438-b452-30d13c2ef4db" /> <img width="628" height="875" alt="image" src="https://github.com/user-attachments/assets/f6e42030-fe9c-44a7-b155-56aa300adbef" />
+
+
 
 ## Project Overview
 
